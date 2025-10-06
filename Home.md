@@ -14,7 +14,11 @@ average distance of attempted shots
 I proceeded to an OLS estimation, with model significance and coefficient tests.
 I used Chow (variable stability) and variable addition tests.
 
-Conclusion is that minutes played as well as average distance of attempted shots are both significant to explain 3pt shooting percentages. In the process, I also considered player position (guards, forwards, centers) as well as percentage of shots taken in the corner. Those 2 variables did not improve the model explicative power.
+PART 1 CONCLUSION::
+
+minutes played as well as average distance of attempted shots are both significant to explain 3pt shooting percentages. In the process, I also considered player position (guards, forwards, centers) as well as percentage of shots taken in the corner. Those 2 variables did not improve the model explicative power.
+
+#######################################################################################
 
 In the second part of my paper (file : ODENCH1.pdf), we look for improvements to the original regression model.
 
@@ -27,6 +31,10 @@ To fix this, I applied a quasi-difference correction for autocorrelation. Then, 
 After correction, coefficients remain stable and significant.
 
 The distance of the shots increases success, while minutes slightly reduce it.
-In part 2 conclusion, the corrected model is valid and could include more variables later.
+
+
+PART 2 CONCLUSION::
+
+the corrected model is valid and could include more variables later.
 
 
