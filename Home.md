@@ -1,4 +1,7 @@
 I wrote this paper in the context of my Econometrics I class at Paris Dauphine - PSL University, in April of 2024.
+
+gretl code
+
 (french language)
 
 It aims at explaining the 3pt shooting percentage of NBA (National Basketball Association) players.
