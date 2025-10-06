@@ -5,8 +5,8 @@ It aims at explaining the 3pt shooting percentage of NBA (National Basketball As
 
 The explaining variables studied are the following:
 
-> minutes played
-> average distance of attempted shots
+minutes played
+average distance of attempted shots
 
 I proceeded to an OLS estimation, with model significance and coefficient tests.
 I used Chow (variable stability) and variable addition tests.
